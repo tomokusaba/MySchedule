@@ -4,7 +4,7 @@
     "nickname": "tomo_kusaba",
     "url": "https://connpass.com/user/tomo_kusaba/"
   },
-  "generatedAt": "2026-12-06T21:11:39.164Z",
+  "generatedAt": "2026-12-07T21:11:37.092Z",
   "events": [
     {
       "id": 411001,
@@ -52,6 +52,18 @@
       "url": "https://pyconjp-staff.connpass.com/event/411396/",
       "groupName": "PyCon JP スタッフ",
       "place": "オンライン",
+      "roles": [
+        "attending"
+      ]
+    },
+    {
+      "id": 415468,
+      "title": "「届け方」を仕組みにする ー 現場から始める情報アクセシビリティ｜A11y Tokyo Meetup",
+      "catch": "書籍『情報アクセシビリティのはじめかた』著者、伊藤芳浩さんとmaddy（杉吉真奈）さんを迎えて",
+      "startedAt": "2027-01-18T19:30:00+09:00",
+      "url": "https://a11ytyo.connpass.com/event/415468/",
+      "groupName": "A11y Tokyo Meetup",
+      "place": "LODGE（LINEヤフー株式会社　紀尾井町オフィス）",
       "roles": [
         "attending"
       ]
