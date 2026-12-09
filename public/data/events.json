@@ -4,7 +4,7 @@
     "nickname": "tomo_kusaba",
     "url": "https://connpass.com/user/tomo_kusaba/"
   },
-  "generatedAt": "2026-12-08T21:11:36.188Z",
+  "generatedAt": "2026-12-09T21:12:47.582Z",
   "events": [
     {
       "id": 411001,
@@ -88,6 +88,18 @@
       "url": "https://toyama-eng.connpass.com/event/411004/",
       "groupName": "富山合同勉強会",
       "place": "富山国際会議場",
+      "roles": [
+        "attending"
+      ]
+    },
+    {
+      "id": 415768,
+      "title": "みかんさんIgnite登壇体験談＆牛尾さんとAzure Functionsでわいがやする3周年イベ",
+      "catch": "わいわい検証したい！",
+      "startedAt": "2026-12-25T19:00:00+09:00",
+      "url": "https://azure-waigaya.connpass.com/event/415768/",
+      "groupName": "Azureわいがや会",
+      "place": "THE LINKPILLAR 1 NORTH",
       "roles": [
         "attending"
       ]
