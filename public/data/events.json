@@ -4,7 +4,7 @@
     "nickname": "tomo_kusaba",
     "url": "https://connpass.com/user/tomo_kusaba/"
   },
-  "generatedAt": "2026-12-13T21:12:16.173Z",
+  "generatedAt": "2026-12-14T21:12:42.671Z",
   "events": [
     {
       "id": 411001,
@@ -54,6 +54,20 @@
       "place": "オンライン",
       "roles": [
         "attending"
+      ]
+    },
+    {
+      "id": 415970,
+      "title": ".NETラボ 勉強会 2027年1月",
+      "catch": "ハイブリッド勉強会(YouTube Live)",
+      "startedAt": "2027-01-23T13:00:00+09:00",
+      "url": "https://dotnetlab.connpass.com/event/415970/",
+      "groupName": ".NETラボ",
+      "place": "ピクシブ株式会社",
+      "roles": [
+        "attending",
+        "organizing",
+        "speaking"
       ]
     },
     {
