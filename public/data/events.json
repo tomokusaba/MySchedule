@@ -4,7 +4,7 @@
     "nickname": "tomo_kusaba",
     "url": "https://connpass.com/user/tomo_kusaba/"
   },
-  "generatedAt": "2026-12-17T21:11:10.099Z",
+  "generatedAt": "2026-12-18T21:10:54.708Z",
   "events": [
     {
       "id": 411001,
@@ -114,6 +114,18 @@
       "url": "https://toyama-eng.connpass.com/event/411004/",
       "groupName": "富山合同勉強会",
       "place": "富山国際会議場",
+      "roles": [
+        "attending"
+      ]
+    },
+    {
+      "id": 415803,
+      "title": "BuriKaigi 2027 個人寄付",
+      "catch": "「心付けをしたくて仕方がない」というヲタ向け",
+      "startedAt": "2027-01-08T10:00:00+09:00",
+      "url": "https://toyama-eng.connpass.com/event/415803/",
+      "groupName": "富山合同勉強会",
+      "place": "",
       "roles": [
         "attending"
       ]
