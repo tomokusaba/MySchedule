@@ -28,6 +28,17 @@ test("mergeEventCollections deduplicates events and preserves every public activ
   assert.equal(result[0].groupName, "技術コミュニティ");
 });
 
+test("mergeEventCollections excludes cancelled events", () => {
+  const result = mergeEventCollections({
+    attending: [event({ open_status: "cancelled" }), event({ id: 43, open_status: "open" })],
+    organizing: [],
+    speaking: [],
+  });
+
+  assert.equal(result.length, 1);
+  assert.equal(result[0].id, 43);
+});
+
 test("normalizeEvent rejects URLs outside connpass", () => {
   assert.throws(() => normalizeEvent(event({ url: "https://example.org/not-connpass" })), /untrusted URL/);
 });

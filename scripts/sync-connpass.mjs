@@ -58,6 +58,10 @@ export function mergeEventCollections(collections) {
     }
 
     for (const sourceEvent of sourceEvents) {
+      if (typeof sourceEvent.open_status === "string"
+        && sourceEvent.open_status.trim().toLowerCase() === "cancelled") {
+        continue;
+      }
       const event = normalizeEvent(sourceEvent);
       const existing = byId.get(event.id);
       if (existing) {
