@@ -4,7 +4,7 @@
     "nickname": "tomo_kusaba",
     "url": "https://connpass.com/user/tomo_kusaba/"
   },
-  "generatedAt": "2026-12-23T21:11:05.835Z",
+  "generatedAt": "2026-12-24T21:11:00.277Z",
   "events": [
     {
       "id": 411001,
@@ -152,6 +152,19 @@
       "place": "Dタワー富山 F2",
       "roles": [
         "attending"
+      ]
+    },
+    {
+      "id": 417218,
+      "title": "PyCon mini Shizuoka 2027 mtg/作業会 2026.12.30",
+      "catch": "運営ミーティング&作業会です！",
+      "startedAt": "2026-12-30T21:00:00+09:00",
+      "url": "https://pycon-shizu.connpass.com/event/417218/",
+      "groupName": "PyCon mini Shizuoka",
+      "place": "オンライン",
+      "roles": [
+        "attending",
+        "organizing"
       ]
     },
     {
@@ -3112,8 +3125,8 @@
       "title": "[RAG]Google Cloud×Gemini×LINEハンズオン【BOT AWARDS2024】",
       "catch": "",
       "startedAt": "2024-04-23T19:00:00+09:00",
-      "url": "https://linedevelopercommunity.connpass.com/event/315468/",
-      "groupName": "LINE Developer Community",
+      "url": "https://l-dc.connpass.com/event/315468/",
+      "groupName": "L-Developer Community",
       "place": "オンライン",
       "roles": [
         "attending"
